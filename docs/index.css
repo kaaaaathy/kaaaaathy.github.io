@@ -4,11 +4,6 @@
 }
 
 @font-face {
-    font-family: 'TimesNRS';
-    src: url('fonts/TimesNRS.otf');
-}
-
-@font-face {
     font-family: 'HBLossy';
     src: url('fonts/HBLossyWeb.woff2');
 }
@@ -26,17 +21,11 @@ h2 a,
 #content a {
     border-bottom: 1px dotted #333;
 
-    /* border: 1px dotted lime;
-    padding: 0px 2px;
-    background-color: rgb(211, 250, 210); */
 }
 
 
 
-/* #aboutcontainer a{
-    border-bottom: 1px dotted #333;
 
-} */
 .flourish {
     color: mediumslateblue;
     padding-right: 4px;
@@ -235,7 +224,7 @@ h2 a:active,
 }
 
 #work-stuff a img {
-    background-color: snow;
+    background-color: whitesmoke;
     width: 100%;
     height: auto;
     opacity: 1;
@@ -548,7 +537,7 @@ ul {
 
         position: sticky;
         top: -40px;
-        background-color: snow;
+        background-color: whitesmoke;
 
         width: 100%;
         box-sizing: border-box;
@@ -605,7 +594,6 @@ ul {
 
     #logo-m {
         display: initial;
-        line-height: 20px;
         opacity: 1;
 
     }
@@ -679,7 +667,26 @@ ul {
 
 }
 
+@keyframes marquee {
+    0% {
+        transform: translateX(5%);
+    }
 
+    50% {
+        transform: translateX(80%);
+    }
+
+    100% {
+        transform: translateX(5%);
+    }
+}
+
+#marquee {
+    animation: marquee 20s linear infinite;
+    margin: 5px 0px;
+    padding-bottom: 3px;
+
+}
 
 
 /*--------------------------------------------------------------*/
@@ -743,5 +750,6 @@ ul {
         border-radius: 0px;
 
     }
+
 
 }

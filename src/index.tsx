@@ -8,6 +8,7 @@ import { pubs as pubItems } from "./pubs";
 import { press as pressItems } from "./press";
 
 
+
 function Writing() {
 
   return (
@@ -47,8 +48,7 @@ function Navbar() {
         kathy wu
       </Link>
       <Link id="logo-m" to={"/"}>
-        {/* @ts-ignore */}
-        <marquee scrollamount="4" behavior="alternate">kathy wu</marquee>
+        <p id="marquee">kathy wu</p>
       </Link>
 
 
