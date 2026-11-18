@@ -124,10 +124,10 @@ After the show, I turned all participant questions into little zines which repur
     "year": "2026",
     "thumb": "b1.jpg",
     "content": `  
-  Work in progress! Created as a workspace artist-in-residence at the Center for Book Arts. Edition of 20.
+ Created as an artist-in-residence at the Center for Book Arts. Edition of 20.
 
   a RISO printed woven accordion book of ekphrastic poems-in-progress by the artist, kathy wu; Found and manipulated compositions from Google Open Images v7 data set sit alongside Muybridge's Untitled (Horse + Jockey) — a nod to Rebecca Solnit's book, River of Shadows, which swirls together Muybridge's early photography of California with present day Silicon Valley expansionism. 
-[w1.jpg]
+[b1.jpg]
 [w2.jpg]
 [w0.jpg]
 [w3.jpg]
@@ -847,7 +847,7 @@ I created interpretive “conversion tools” in the form of frames and boxes. E
 
   <br>
   <br>
-  <span class="emph">virtual world</span>
+  <li>virtual world</li>
   Eventually I collected enough to fill up a room with artifacts. I found textual objects and materials of different weights and densities and quantified them in bytes.
   The piece also featured sculptural metaphors like downloading across glass jars, as well as plastic physical hard-drives.
   [1.png]

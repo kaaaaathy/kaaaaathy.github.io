@@ -656,7 +656,6 @@ ul {
 
 #work-stuff a img {
     margin-bottom: 2%;
-    /* border-radius: 0px; */
 
 }
 
@@ -683,7 +682,7 @@ ul {
 
 #marquee {
     animation: marquee 20s linear infinite;
-    margin: 5px 0px;
+    margin: 6px 0px;
     padding-bottom: 3px;
 
 }
