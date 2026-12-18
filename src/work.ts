@@ -1,5 +1,36 @@
 export const work = [
   {
+    "folder": "accretion-erosion",
+    "name": "accretion / erosion",
+    "tags": "",
+    "year": "2026",
+    "thumb": "thumb.jpg",
+    "content": `Created in collaboration with five other artist-writers while an artist-in-resident at Center for Book Arts.
+More images to come from an upcoming exhibition in January 2027.
+
+    <li>buried matter</li>
+       This artist book object is a sculptural anthology about erosion and accretion as metaphor and framework for thinking through land, territory, memory, and the body. The booklet assembles writing and images from  Katerina Ramos-Jordan, Mariana Ramos Ortiz, K Yin, basalt hsu, and Ryan C. Clarke. It includes site specific materials to the contributors research, connecting geographies of the Caribbean, the South Pacific, the American South and Southwest.
+
+[box1.jpg]
+    [open1.jpg]
+            [attribution.jpg]
+
+    
+    <li>anthology</li>
+    Edition of 10. RISO printed on an MF9450 in Medium Blue and Metallic Gold on Mohawk Miscanthus Paper. Coptic bound in a cover of cast sand.
+              [submerge.jpg]
+                [interior.jpg]
+
+[book2.jpg]
+    [book4.jpg]
+    [book5.jpg]
+    [book6.jpg]
+    [book9.jpg]
+            [front.jpg]
+`
+
+  },
+  {
     "folder": "uncertain-weathers",
     "name": "into uncertain weathers",
     "tags": "",
