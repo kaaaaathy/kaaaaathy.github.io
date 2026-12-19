@@ -1,35 +1,5 @@
 export const work = [
-  {
-    "folder": "accretion-erosion",
-    "name": "accretion / erosion",
-    "tags": "",
-    "year": "2026",
-    "thumb": "thumb.jpg",
-    "content": `Created in collaboration with five other artist-writers while an artist-in-resident at Center for Book Arts.
-More images to come from an upcoming exhibition in January 2027.
 
-    <li>buried matter</li>
-       This artist book object is a sculptural anthology about erosion and accretion as metaphor and framework for thinking through land, territory, memory, and the body. The booklet assembles writing and images from  Katerina Ramos-Jordan, Mariana Ramos Ortiz, K Yin, basalt hsu, and Ryan C. Clarke. It includes site specific materials to the contributors research, connecting geographies of the Caribbean, the South Pacific, the American South and Southwest.
-
-[box1.jpg]
-    [open1.jpg]
-            [attribution.jpg]
-
-    
-    <li>anthology</li>
-    Edition of 10. RISO printed on an MF9450 in Medium Blue and Metallic Gold on Mohawk Miscanthus Paper. Coptic bound in a cover of cast sand.
-              [submerge.jpg]
-                [interior.jpg]
-
-[book2.jpg]
-    [book4.jpg]
-    [book5.jpg]
-    [book6.jpg]
-    [book9.jpg]
-            [front.jpg]
-`
-
-  },
   {
     "folder": "uncertain-weathers",
     "name": "into uncertain weathers",
@@ -99,6 +69,74 @@ After the show, I turned all participant questions into little zines which repur
  If you are featured in these photos as an attendee but don't want to be, please reach out and I will take it down.
 `
   },
+
+
+  {
+    "folder": "accretion-erosion",
+    "name": "accretion / erosion",
+    "tags": "",
+    "year": "2026",
+    "thumb": "submerge.jpg",
+    "content": `Created in collaboration with five other artist-writers while an artist-in-resident at Center for Book Arts.
+More images to come from an upcoming exhibition in January 2027.
+
+    <li>buried matter</li>
+       This artist book object is a sculptural anthology about erosion and accretion as metaphor and framework for thinking through land, territory, memory, and the body. The booklet assembles writing and images from  Katerina Ramos-Jordan, Mariana Ramos Ortiz, K Yin, basalt hsu, and Ryan C. Clarke. It includes site specific materials to the contributors research, connecting geographies of the Caribbean, the South Pacific, the American South and Southwest.
+
+[box1_bg.jpg]
+    [thumb.jpg]
+            [attribution.jpg]
+
+    
+    <li>anthology</li>
+    Edition of 10. RISO printed on an MF9450 in Medium Blue and Metallic Gold on Mohawk Miscanthus Paper. Coptic bound in a cover of cast sand.
+              [submerge.jpg]
+                [interior.jpg]
+
+[book2.jpg]
+    [book4.jpg]
+    [book5.jpg]
+    [book6.jpg]
+    [book9.jpg]
+            [front.jpg]
+`
+
+  },
+
+  {
+    "folder": "she-will-last",
+    "name": "she will last as long as stones",
+    "tags": "",
+    "year": "2024–2026",
+    "thumb": "video2.gif",
+    "content": `
+Book of visual poetry on themes of geology, computation, migration, and loss. Design by Dorothy Lin, edited by Corinne Butta. Printed in an edition of 1,000. Published by <a href="https://wendyssubway.com/publishing/titles/she-will-last-as-long-as-stones" target="_blank">Wendy's Subway Press.</a>
+   [cover.jpg]
+  [03-flat.jpg]
+  [06-flat.jpg]
+  [video2.gif] 
+    [video1.gif]
+      <iframe src="https://player.vimeo.com/video/1160624808" frameborder="0" width="100%" height ="350"></iframe class="video">
+
+    <li>performances</li>
+    Photos from book tour in 2025–2026! Videos by Amelia Doll. 
+    [wendys.jpg]
+    <iframe src="https://player.vimeo.com/video/1160585792" frameborder="0" width="100%" height ="350"></iframe class="video">
+    <iframe src="https://player.vimeo.com/video/1160585890" frameborder="0" width="100%" height ="350"></iframe class="video">
+    <br>
+    <li>early version</li>
+
+ Originally, the work was performed as MFA thesis project for Brown University Literary Arts program, 2024. Advised by Sawako Nakayasu. 
+A huge thank you to Si-Min Chong for taking these photos/video!
+
+  [still5.jpg]
+  [still1.jpg]
+  [still3.jpg]
+ <iframe src="https://player.vimeo.com/video/947107796" frameborder="0" width="100%" height ="320"></iframe class="video">
+    <br>
+`
+  },
+
   {
     "folder": "weaves",
     "name": "scintillations",
@@ -124,30 +162,6 @@ After the show, I turned all participant questions into little zines which repur
             On show at SoMad Gallery, NYC. Photo credit to Yi Hsuan Lai.
             [somad-2.jpg]
        `},
-
-  {
-    "folder": "no-object",
-    "name": "there is no mineral of futurity",
-    "tags": "",
-    "year": "2023",
-    "thumb": "thumb.jpg",
-    "content": `Cyanotype on cotton and paper, approx 30 inches square. 
-    The piece depicts error screens, cursors, glitches, alongside mining sites in Google satellite imagery and settler colonial cartographies. Among these are lithium mines in the American Southwest and cobalt mines in the Congo, both of which are crucial for battery production; the piece’s geographies also include a 19th century map of the largest copper mine in the world, based in Chile, which played a critical role in the dawn of electricity and electronics. 
-  These cyanotype images were developed using solar power and iron-based pigment, which nods to photography’s material basis. Perhaps there is something about photography which pretends to be virtual as well, which creates what Susan Sontag calls a “fracturing, dislocating vision that only the camera supplies.” 
-  
-  [no-object.png]
-  [7.jpg]
-  [3.jpg]
-  [17.jpg]
-  [6.jpg]
-
-
-
-`
-
-  },
-
-
   {
     "folder": "image-of-a-horse",
     "name": "image of an image",
@@ -169,6 +183,7 @@ After the show, I turned all participant questions into little zines which repur
 `
 
   },
+
   {
     "folder": "field",
     "name": "a field",
@@ -201,38 +216,7 @@ After the show, I turned all participant questions into little zines which repur
   `
   },
 
-  {
-    "folder": "she-will-last",
-    "name": "she will last as long as stones",
-    "tags": "",
-    "year": "2024–2026",
-    "thumb": "thumb.jpg",
-    "content": `
-Book of visual poetry on themes of geology, computation, migration, and loss. Design by Dorothy Lin, edited by Corinne Butta. Printed in an edition of 1,000. Published by <a href="https://wendyssubway.com/publishing/titles/she-will-last-as-long-as-stones" target="_blank">Wendy's Subway Press.</a>
-  [cover.jpg]
-  [03-flat.jpg]
-  [06-flat.jpg]
-  
-    <li>performances</li>
-    Photos from book tour in 2025–2026! Videos by Amelia Doll. 
-    [wendys.jpg]
-    <iframe src="https://player.vimeo.com/video/1160585792" frameborder="0" width="100%" height ="350"></iframe class="video">
-    <iframe src="https://player.vimeo.com/video/1160585890" frameborder="0" width="100%" height ="350"></iframe class="video">
-    <br>
-Multimedia element from performances—
-    <iframe src="https://player.vimeo.com/video/1160624808" frameborder="0" width="100%" height ="320"></iframe class="video">
-    <li>early version</li>
 
- Originally, the work was performed as MFA thesis project for Brown University Literary Arts program, 2024. Advised by Sawako Nakayasu. 
-A huge thank you to Si-Min Chong for taking these photos/video!
-
-  [still5.jpg]
-  [still1.jpg]
-  [still3.jpg]
- <iframe src="https://player.vimeo.com/video/947107796" frameborder="0" width="100%" height ="320"></iframe class="video">
-    <br>
-`
-  },
 
 
   {
@@ -249,7 +233,27 @@ A huge thank you to Si-Min Chong for taking these photos/video!
           [detail7.JPG]
 
       `},
+  {
+    "folder": "no-object",
+    "name": "there is no mineral of futurity",
+    "tags": "",
+    "year": "2023",
+    "thumb": "thumb.jpg",
+    "content": `Cyanotype on cotton and paper, approx 30 inches square. 
+    The piece depicts error screens, cursors, glitches, alongside mining sites in Google satellite imagery and settler colonial cartographies. Among these are lithium mines in the American Southwest and cobalt mines in the Congo, both of which are crucial for battery production; the piece’s geographies also include a 19th century map of the largest copper mine in the world, based in Chile, which played a critical role in the dawn of electricity and electronics. 
+  These cyanotype images were developed using solar power and iron-based pigment, which nods to photography’s material basis. Perhaps there is something about photography which pretends to be virtual as well, which creates what Susan Sontag calls a “fracturing, dislocating vision that only the camera supplies.” 
+  
+  [no-object.png]
+  [7.jpg]
+  [3.jpg]
+  [17.jpg]
+  [6.jpg]
 
+
+
+`
+
+  },
 
 
   {
@@ -340,27 +344,27 @@ Website → <a href="https://kaaathy.com/blue/index.html" target="_blank">virtua
 
     `
   },
-  {
-    "folder": "bisbee",
-    "name": "Bisbee",
-    "tags": "weaving",
-    "year": "2026",
-    "thumb": "0-alt.jpg",
-    "content": `
-    Wool, cotton, and copper-leafed paper on copper wire warp. Better pictures coming soon (maybe!)
-    Thank you <a href="https://www.emmanuelfernandoserrano.com/" target="_blank">Fernando Serrano</a> for the dyed blue churro and copper leaf <3
+  // {
+  //   "folder": "bisbee",
+  //   "name": "Bisbee",
+  //   "tags": "weaving",
+  //   "year": "2026",
+  //   "thumb": "0-alt.jpg",
+  //   "content": `
+  //   Wool, cotton, and copper-leafed paper on copper wire warp. Better pictures coming soon (maybe!)
+  //   Thank you <a href="https://www.emmanuelfernandoserrano.com/" target="_blank">Fernando Serrano</a> for the dyed blue churro and copper leaf <3
 
-    [0-alt.jpg]
-    [4.jpg]
-    [7.jpg]
-        [5.jpg]
+  //   [0-alt.jpg]
+  //   [4.jpg]
+  //   [7.jpg]
+  //       [5.jpg]
 
-    [weave5.jpg]
+  //   [weave5.jpg]
 
 
 
-    `
-  },
+  //   `
+  // },
 
 
 
@@ -408,30 +412,6 @@ Website → <a href="https://kaaathy.com/blue/index.html" target="_blank">virtua
   [quilt.jpg]
 `
   },
-  {
-    "folder": "stope",
-    "name": "stope",
-    "tags": "",
-    "year": "2025",
-    "thumb": "detail2.jpg",
-    "content": `
-<i>stope</i> is an artist book compiling photography from copper mining sites: Bisbee and Sahauritas, Arizona, and Sewell in Chile. Set in "copper green," nodding at oxidation and malachite deposits found in these areas, the monochrome book also alludes to industries' increased reliance on copper for so-called green technologies.
-The sheer book lends a thread of connectivity between these related sites of violence, using both found text and photography to "conduct," as copper does, a salient thread across continents.            Inkjet on organza.
-            [spread1.jpg]
-            [spread2.jpg]
-      [spread4.jpg]
-
-<br>
-<li>Detail</li>
-            [detail0.jpg]
-            [detail1.jpg]
-            [detail2.jpg]
-            [detail4.jpg]
-             [cover1.jpg]
-
-                                   
-
-        `},
   {
     "folder": "fossils",
     "name": "litany for the ground (fossils)",
@@ -482,6 +462,31 @@ USB, USB-C, SD card... I give credit to the brilliant Mika Ben Amar <a href="htt
           [usb.JPG]
 
       `},
+  {
+    "folder": "stope",
+    "name": "stope",
+    "tags": "",
+    "year": "2025",
+    "thumb": "detail2.jpg",
+    "content": `
+<i>stope</i> is an artist book compiling photography from copper mining sites: Bisbee and Sahauritas, Arizona, and Sewell in Chile. Set in "copper green," nodding at oxidation and malachite deposits found in these areas, the monochrome book also alludes to industries' increased reliance on copper for so-called green technologies.
+The sheer book lends a thread of connectivity between these related sites of violence, using both found text and photography to "conduct," as copper does, a salient thread across continents.            Inkjet on organza.
+            [spread1.jpg]
+            [spread2.jpg]
+      [spread4.jpg]
+
+<br>
+<li>Detail</li>
+            [detail0.jpg]
+            [detail1.jpg]
+            [detail2.jpg]
+            [detail4.jpg]
+             [cover1.jpg]
+
+                                   
+
+        `},
+
 
   {
     "folder": "dwell",
@@ -722,57 +727,57 @@ Participants were given simple card templates to draw or collage on. These were 
 `
   },
 
-  {
-    "folder": "internetgeo",
-    "name": "internet geology",
-    "tags": "Mixed media, data, projection, sound, poetry",
-    "year": "2022",
-    "thumb": "vid-short.gif",
-    "content": `
-  Internet Geology is a multimedia installation which highlights geographic sites of copper extraction and outlines the role of copper in technology and internet infrastructures. 
-  
-  Inspired by Fernando Godoy’s copper mine recordings, Trevor Paglen’s drone footage project, and Sam Lavigne’s web scrape of oil news, the digital projection combines sound, maps, government data, and poetry to play with the aesthetics of systemized extraction and "the field." 
-  <iframe src="https://player.vimeo.com/video/778307297?h=7132e13db1&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width="100%" height="396" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe class="video">
+  //   {
+  //     "folder": "internetgeo",
+  //     "name": "internet geology",
+  //     "tags": "Mixed media, data, projection, sound, poetry",
+  //     "year": "2022",
+  //     "thumb": "vid-short.gif",
+  //     "content": `
+  //   Internet Geology is a multimedia installation which highlights geographic sites of copper extraction and outlines the role of copper in technology and internet infrastructures. 
 
-  The installation combines the satellite’s gaze (via OpenMapBox) and Open Mineral data from US governmental data bases on worldwide copper mines, smelters, and plants. This piece is projected on to a copper-infused, copper-colored conductive fabric. 
-   [geostill.jpg]
- [action.jpg]
-  [one.jpg] 
+  //   Inspired by Fernando Godoy’s copper mine recordings, Trevor Paglen’s drone footage project, and Sam Lavigne’s web scrape of oil news, the digital projection combines sound, maps, government data, and poetry to play with the aesthetics of systemized extraction and "the field." 
+  //   <iframe src="https://player.vimeo.com/video/778307297?h=7132e13db1&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width="100%" height="396" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe class="video">
 
-In front is a metaphorical "circuit" of objects: a sculptural installation of yarn, selvage circuitry, smart phone, found natural materials, and copper tape. Touching part of the sculpture closes the circuit and subtly manipulate the projection & sound.
-  [topview.jpg]
+  //   The installation combines the satellite’s gaze (via OpenMapBox) and Open Mineral data from US governmental data bases on worldwide copper mines, smelters, and plants. This piece is projected on to a copper-infused, copper-colored conductive fabric. 
+  //    [geostill.jpg]
+  //  [action.jpg]
+  //   [one.jpg] 
+
+  // In front is a metaphorical "circuit" of objects: a sculptural installation of yarn, selvage circuitry, smart phone, found natural materials, and copper tape. Touching part of the sculpture closes the circuit and subtly manipulate the projection & sound.
+  //   [topview.jpg]
 
 
-  Made with found objects, copper, Leaflet.js, Mapbox, Tone.js, with thanks to Freesound.org user Travis Needham. 
+  //   Made with found objects, copper, Leaflet.js, Mapbox, Tone.js, with thanks to Freesound.org user Travis Needham. 
 
-`
+  // `
 
-  },
+  //   },
 
-  {
-    "folder": "semiconduction",
-    "name": "Touching Each Other Through Semi Conduction",
-    "tags": "Interactive, HTML",
-    "year": "2021–3",
-    "thumb": "semi6.gif",
-    "content": `A two-part poem diptych between screen-based work and artist book. Reflections on supply chain, migrant labor, Foxconn, diaspora.
-    <br>
-    <li>artist book</li>
-    [companion1.jpg]
-    [companion2.jpg]
-    <br>
-    <li>digital poem</li>
-    An <a href="semiconduction/index.html" target="_blank">interactive web poem</a> I wrote and coded about Chinese workers in a context of mass production.
-    Works on mobile. As seen in <a href="https://thenewriver.us/" target="_blank">New River's Fall 2022</a> publication. For a more spatial viewing experience, try on a desktop computer.
-     [semi6.gif]
+  // {
+  //   "folder": "semiconduction",
+  //   "name": "Touching Each Other Through Semi Conduction",
+  //   "tags": "Interactive, HTML",
+  //   "year": "2021–3",
+  //   "thumb": "semi6.gif",
+  //   "content": `A two-part poem diptych between screen-based work and artist book. Reflections on supply chain, migrant labor, Foxconn, diaspora.
+  //   <br>
+  //   <li>artist book</li>
+  //   [companion1.jpg]
+  //   [companion2.jpg]
+  //   <br>
+  //   <li>digital poem</li>
+  //   An <a href="semiconduction/index.html" target="_blank">interactive web poem</a> I wrote and coded about Chinese workers in a context of mass production.
+  //   Works on mobile. As seen in <a href="https://thenewriver.us/" target="_blank">New River's Fall 2022</a> publication. For a more spatial viewing experience, try on a desktop computer.
+  //    [semi6.gif]
 
-     Still image:
-     [semi_crop.jpg]
+  //    Still image:
+  //    [semi_crop.jpg]
 
-    <br>
- 
-    `
-  },
+  //   <br>
+
+  //   `
+  // },
 
   {
     "folder": "looting",
