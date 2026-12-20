@@ -24,6 +24,10 @@ h2 a,
 }
 
 
+html {
+    overflow-x: hidden;
+}
+
 
 
 .flourish {
@@ -695,8 +699,6 @@ ul {
 /*--------------------------------------------------------------*/
 
 @media screen and (max-width: 520px) {
-
-
 
 
 

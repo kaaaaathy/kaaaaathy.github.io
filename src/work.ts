@@ -95,6 +95,8 @@ More images to come from an upcoming exhibition in January 2027.
 
 [book2.jpg]
     [book4.jpg]
+        Poems above by basalt hsu.
+<br>
     [book5.jpg]
     [book6.jpg]
     [book9.jpg]
