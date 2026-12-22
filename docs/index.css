@@ -24,7 +24,9 @@ h2 a,
 }
 
 
-html {
+html,
+body,
+section {
     overflow-x: hidden;
 }
 
